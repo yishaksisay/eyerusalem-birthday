@@ -29,7 +29,7 @@ const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
   name: "Eyerusalem",
   photo: "./img/eyerusalem.jpg",       // Place your photo in the img/ folder
-  music: "",      // No music file included
+  music: "./music/hbd.mp3",      // Classical Happy Birthday music
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
